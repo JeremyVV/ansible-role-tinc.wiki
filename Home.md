@@ -10,6 +10,8 @@ This should be returned:
 
 If you get a 'Permission Denied' error or anything else, there is likely a problem with the TUN configuration for your container/vps.
 
+`ip ad sh tun0`
+
 # Troubleshoot Tinc
 
 If tinc starts without problems, but if the VPN doesn’t work, you will have to find the cause of the problem. The first thing to do is to start tinc with a high debug level in the foreground, so you can directly see everything tinc logs:
